@@ -1,13 +1,13 @@
 ## Project management
-1. versition control system
+1. versition control system<br>
    github
-2. Issue/Feature tracker
+2. Issue/Feature tracker<br>
    github issue
-3. Task manager
+3. Task manager<br>
    github project
-4. team communication
+4. team communication<br>
    slack
-5. document
+5. document<br>
    google docs
 
 ## Common Rule

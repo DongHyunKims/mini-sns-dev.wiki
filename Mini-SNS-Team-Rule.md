@@ -35,7 +35,8 @@
 - CRUD 메소드 작성법 : get(검색), update(수정), delete(삭제), create(생성)
 - 같은 라인의 statement에 {} 작성
 - html, css 기본 작성 룰을 따른다.
-- github flow를 따른다. branch의 이름은 [기능명]-implement로 작성
+- github flow를 따른다. 기본적인 develop branch에서 개발, branch의 이름은 [기능명]-implement로 작성
+ex)login-implement
 tip. https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/
 
 ## Design

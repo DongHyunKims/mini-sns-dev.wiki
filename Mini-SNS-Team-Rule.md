@@ -24,6 +24,7 @@
 - daily note : 12시 전까지 작성해서 슬랙 업로드. 다음날 목표, done, ready, doing,  궁금한점, 회고 2~4줄
 - 코드리뷰 : 3일에 한번은 코드리뷰를 진행
 - 힘든점 이야기 : 3일에 한번 자신이 힘든 점을 이야기 하고 같이 공유
+- working time : 7시까지, 7시 이후 공부 수행
 
 ## Team code convention
 - editor는 자유

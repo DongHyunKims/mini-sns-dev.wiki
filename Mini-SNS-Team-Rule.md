@@ -39,6 +39,7 @@
 - github flow를 따른다. 기본적인 develop branch에서 개발, branch의 이름은 [기능명]-implement로 작성
 ex)login-implement
 tip. https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/
+- 이슈 close 이후 완성된 내용 comment
 
 ## Design
 - ui flow chart를 설계

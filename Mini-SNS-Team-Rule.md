@@ -40,6 +40,7 @@
 ex)login-implement
 tip. https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/
 - 이슈 close 이후 완성된 내용 comment
+- 백로그(엑셀) 있는 것을 GITHUB이슈에 작성한다.
 
 ## Design
 - ui flow chart를 설계
